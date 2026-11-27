@@ -15,7 +15,7 @@ Checked on 2026-11-27, on Windows.
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Pending: commit, tag and push still to do | |
+| 1. Git and GitHub | Yes | |
 | 2. The terminal | Yes | |
 | 3. Reading TypeScript | Yes | |
 | 4. HTTP, JSON and APIs | Yes | |
